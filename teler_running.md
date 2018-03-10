@@ -1,1 +1,0 @@
-![running](https://github.com/ziiber/teler/blob/master/teler_running.jpg?raw=true")
